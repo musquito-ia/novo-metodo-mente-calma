@@ -1,0 +1,12 @@
+#paraquem { padding: 100px 0; background: var(--creme2); }
+#paraquem .inner { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+#paraquem h2 { font-size: clamp(2rem,4vw,2.6rem); color: var(--verde); line-height: 1.2; margin-bottom: 32px; }
+.check-list { display: flex; flex-direction: column; gap: 16px; }
+.check-item { display: flex; align-items: flex-start; gap: 14px; }
+.check-circle { width: 32px; height: 32px; background: var(--verde-pale); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--verde); font-weight: 800; font-size: 14px; flex-shrink: 0; margin-top: 2px; }
+.check-item p { color: var(--texto2); font-size: 16px; line-height: 1.6; }
+.check-item p strong { color: var(--texto); display: block; }
+.nao-list { margin-top: 32px; }
+.nao-list h4 { color: var(--laranja); font-size: 14px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 16px; }
+.nao-item { display: flex; align-items: center; gap: 10px; color: var(--texto2); font-size: 15px; padding: 10px 0; border-bottom: 1px solid var(--creme); }
+.nao-item::before { content: '✗'; color: var(--laranja); font-weight: 700; }

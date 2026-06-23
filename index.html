@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Método Mente Calma — Protocolo Alimentar 30 Dias para Crianças com TDAH</title>
+<meta name="description" content="Guia alimentar completo para mães de crianças com TDAH. Cardápio 30 dias, receitas, lancheira escolar e rotina. Ebook + Aplicativo com entrega imediata." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,500&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --forest:#0f2e23;
+    --forest-deep:#091d16;
+    --moss:#1d4a39;
+    --sage:#7fae8f;
+    --mint:#cfe8d5;
+    --cream:#f6f3ea;
+    --paper:#fbfaf4;
+    --apricot:#f3a05a;
+    --apricot-deep:#e07d2e;
+    --ink:#13261f;
+    --muted:#5d7068;
+    --line:rgba(15,46,35,.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'DM Sans',system-ui,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.08;font-weight:600;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+  .eyebrow{
+    font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--apricot-deep);margin-bottom:18px;display:inline-block;
+  }
+
+  /* BUTTONS */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    background:var(--apricot);color:#fff;font-weight:700;font-size:1.06rem;
+    padding:19px 38px;border-radius:60px;text-decoration:none;border:none;cursor:pointer;
+    box-shadow:0 12px 30px -8px rgba(224,125,46,.55);
+    transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+    font-family:'DM Sans',sans-serif;
+  }
+  .btn:hover{transform:translateY(-3px);box-shadow:0 18px 38px -8px rgba(224,125,46,.65);background:var(--apricot-deep)}
+  .btn .sub{font-size:.72rem;font-weight:600;opacity:.85;display:block;letter-spacing:.03em}
+  .btn-big{flex-direction:column;padding:16px 44px;line-height:1.15}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(120% 90% at 85% 0%,rgba(243,160,90,.18),transparent 55%),
+      linear-gradient(160deg,var(--forest) 0%,var(--forest-deep) 100%);
+    color:var(--cream);padding:20px 0 110px;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;left:-10%;bottom:-30%;width:50%;height:80%;
+    background:radial-gradient(circle,rgba(127,174,143,.22),transparent 65%);pointer-events:none;
+  }
+  .nav{display:flex;justify-content:flex-end;align-items:center;margin-bottom:16px;position:relative;z-index:2}
+  .logo{font-family:'Fraunces',serif;font-weight:700;font-size:1.35rem;color:var(--cream);display:flex;align-items:center;gap:10px}
+  .logo .dot{width:11px;height:11px;border-radius:50%;background:var(--apricot);box-shadow:0 0 0 4px rgba(243,160,90,.25)}
+  .nav .tag{font-size:.82rem;color:var(--sage);font-weight:600}
+  .hero-grid{position:relative;z-index:2;max-width:700px;margin:0 auto;text-align:center}
+  .hero h1{font-size:clamp(2.5rem,5vw,3.85rem);color:#fff;margin-bottom:24px}
+  .hero h1 em{font-style:italic;color:var(--apricot);font-weight:500}
+  .hero .lede{font-size:1.16rem;color:var(--mint);margin-bottom:30px}
+  .hero-bullets{list-style:none;margin:0 0 36px;display:grid;gap:13px;text-align:left;max-width:480px;margin-left:auto;margin-right:auto}
+  .hero-bullets li{display:flex;gap:13px;align-items:flex-start;font-size:1rem;color:#eaf3ec;font-weight:500}
+  .hero-bullets svg{flex-shrink:0;margin-top:3px}
+  .hero-cta-row{display:flex;align-items:center;gap:22px;flex-wrap:wrap;justify-content:center}
+  .guarantee{font-size:.85rem;color:var(--sage);display:flex;align-items:center;gap:8px}
+
+  /* MOCKUP */
+  .mockup{position:relative;display:flex;justify-content:center;align-items:center;min-height:420px;margin:36px auto 40px;max-width:560px}
+  .mockup .ebook{
+    width:235px;height:330px;border-radius:6px 14px 14px 6px;
+    background:linear-gradient(150deg,#16382b,#0c241b);
+    box-shadow:-6px 0 0 rgba(0,0,0,.25) inset,18px 26px 60px -18px rgba(0,0,0,.6);
+    position:relative;transform:rotate(-7deg);z-index:1;padding:28px 26px;overflow:hidden;
+    border:1px solid rgba(127,174,143,.25);
+  }
+  .ebook::before{content:"";position:absolute;left:14px;top:0;bottom:0;width:2px;background:rgba(0,0,0,.3)}
+  .ebook .badge{font-size:.62rem;letter-spacing:.18em;color:var(--apricot);font-weight:700;text-transform:uppercase}
+  .ebook .et{font-family:'Fraunces',serif;color:#fff;font-size:1.6rem;line-height:1.05;margin-top:auto;font-weight:600}
+  .ebook .es{font-size:.78rem;color:var(--mint);margin-top:10px}
+  .ebook-inner{display:flex;flex-direction:column;height:100%}
+  .ebook .leaf{position:absolute;right:-20px;top:-20px;width:120px;height:120px;opacity:.5}
+  .mockup .phone{
+    width:160px;height:326px;background:#0a1b15;border-radius:30px;
+    border:7px solid #06120d;box-shadow:18px 26px 55px -16px rgba(0,0,0,.55);
+    position:absolute;right:18px;bottom:0;z-index:2;transform:rotate(5deg);overflow:hidden;
+  }
+  .phone .notch{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:52px;height:5px;border-radius:5px;background:#06120d;z-index:3}
+  .phone .screen{height:100%;background:linear-gradient(180deg,#123528,#0c241b);padding:34px 14px 16px;display:flex;flex-direction:column;gap:10px}
+  .phone .pday{font-family:'Fraunces',serif;color:var(--apricot);font-size:.8rem;font-weight:600}
+  .phone .ph1{color:#fff;font-size:.92rem;font-weight:700;font-family:'Fraunces',serif;line-height:1.15}
+  .phone .pcard{background:rgba(127,174,143,.12);border:1px solid rgba(127,174,143,.2);border-radius:12px;padding:10px 11px}
+  .phone .pcard b{color:#fff;font-size:.7rem;display:block}
+  .phone .pcard span{color:var(--sage);font-size:.6rem}
+  .phone .pcheck{width:16px;height:16px;border-radius:50%;background:var(--apricot);float:right}
+  .phone .pbar{height:5px;border-radius:5px;background:rgba(255,255,255,.12);overflow:hidden;margin-top:4px}
+  .phone .pbar i{display:block;height:100%;width:62%;background:var(--apricot)}
+  .float-tag{
+    position:absolute;background:#fff;color:var(--forest);border-radius:14px;padding:10px 14px;
+    font-size:.72rem;font-weight:700;box-shadow:0 14px 30px -10px rgba(0,0,0,.4);z-index:4;display:flex;gap:8px;align-items:center;
+  }
+  .float-tag.t1{top:8px;left:-6px}
+  .float-tag.t2{bottom:54px;right:-14px}
+  .float-tag .em{font-size:1.1rem}
+
+  /* MARQUEE / TRUST STRIP UNDER HERO */
+  .ministats{background:var(--forest-deep);color:var(--mint);padding:20px 0}
+  .ministats .row{display:flex;justify-content:center;gap:48px;flex-wrap:wrap;font-size:.92rem;font-weight:600}
+  .ministats b{color:#fff;font-family:'Fraunces',serif}
+
+  /* SECTION SHELL */
+  section{padding:92px 0}
+  .center{text-align:center;max-width:680px;margin:0 auto 56px}
+  .center h2{font-size:clamp(2rem,3.8vw,2.85rem);margin-bottom:18px}
+  .center p{color:var(--muted);font-size:1.1rem}
+
+  /* REVIEWS SHORT (after hero) */
+  .reviews-short{background:var(--cream);padding:54px 0;border-bottom:1px solid var(--line)}
+  .stars-line{display:flex;justify-content:center;align-items:center;gap:14px;margin-bottom:34px;flex-wrap:wrap}
+  .stars{color:var(--apricot);font-size:1.2rem;letter-spacing:2px}
+  .stars-line span{font-weight:600;color:var(--muted);font-size:.95rem}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .rev-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 8px 24px -16px rgba(15,46,35,.3)}
+  .rev-card .s{color:var(--apricot);font-size:.92rem;letter-spacing:1px;margin-bottom:12px}
+  .rev-card p{font-size:.96rem;color:var(--ink);margin-bottom:16px}
+  .rev-who{display:flex;align-items:center;gap:11px}
+  .av{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--sage),var(--moss));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem}
+  .rev-who b{font-size:.88rem;display:block}
+  .rev-who small{color:var(--muted);font-size:.78rem}
+
+  /* PROBLEM */
+  .problem{background:var(--paper)}
+  .prob-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:8px}
+  .prob{background:#fff;border:1px solid var(--line);border-left:3px solid var(--apricot);border-radius:0 14px 14px 0;padding:22px 24px}
+  .prob h4{font-family:'DM Sans',sans-serif;font-weight:700;font-size:1.02rem;margin-bottom:6px;display:flex;gap:10px;align-items:center}
+  .prob p{color:var(--muted);font-size:.96rem}
+  .prob .x{color:#c4533a;font-size:1.1rem}
+  .prob-note{text-align:center;margin-top:40px;font-size:1.15rem;color:var(--forest);font-family:'Fraunces',serif;font-style:italic}
+
+  /* SOLUTION */
+  .solution{background:linear-gradient(170deg,var(--forest),var(--forest-deep));color:var(--cream)}
+  .solution .center h2{color:#fff}
+  .solution .center p{color:var(--mint)}
+  .sol-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .sol{background:rgba(127,174,143,.08);border:1px solid rgba(127,174,143,.2);border-radius:18px;padding:30px 26px}
+  .sol .ic{width:50px;height:50px;border-radius:14px;background:rgba(243,160,90,.18);display:flex;align-items:center;justify-content:center;margin-bottom:18px;font-size:1.4rem}
+  .sol h3{color:#fff;font-size:1.25rem;margin-bottom:10px}
+  .sol p{color:var(--mint);font-size:.95rem}
+
+  /* BONUS */
+  .bonus{background:var(--cream)}
+  .bonus-list{display:grid;gap:16px;max-width:760px;margin:0 auto}
+  .bonus-item{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 26px;position:relative;overflow:hidden}
+  .bonus-item .num{width:46px;height:46px;border-radius:12px;background:var(--forest);color:var(--apricot);font-family:'Fraunces',serif;font-weight:700;font-size:1.3rem;display:flex;align-items:center;justify-content:center}
+  .bonus-item h4{font-family:'DM Sans',sans-serif;font-weight:700;font-size:1.05rem;margin-bottom:3px}
+  .bonus-item p{color:var(--muted);font-size:.9rem}
+  .bonus-item .val{font-family:'Fraunces',serif;font-weight:600;color:var(--forest);white-space:nowrap}
+  .bonus-item .val s{color:#b0938a;font-weight:400;display:block;font-size:.8rem}
+  .bonus-tag{position:absolute;top:0;right:0;background:var(--apricot);color:#fff;font-size:.62rem;font-weight:700;padding:4px 12px;border-radius:0 0 0 10px;letter-spacing:.1em}
+
+  /* HOW IT WORKS */
+  .how{background:var(--paper)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;position:relative}
+  .step{text-align:center;padding:0 10px}
+  .step .circle{width:64px;height:64px;border-radius:50%;background:var(--forest);color:#fff;font-family:'Fraunces',serif;font-size:1.5rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;position:relative;z-index:2}
+  .step h3{font-size:1.3rem;margin-bottom:10px}
+  .step p{color:var(--muted);font-size:.96rem}
+  .steps::before{content:"";position:absolute;top:32px;left:18%;right:18%;height:2px;background:repeating-linear-gradient(90deg,var(--sage) 0 8px,transparent 8px 16px);z-index:1}
+
+  /* MAIN OFFER CTA */
+  .offer{background:linear-gradient(160deg,var(--forest-deep),var(--moss));color:#fff;text-align:center}
+  .offer-card{max-width:600px;margin:0 auto;background:var(--paper);color:var(--ink);border-radius:26px;padding:48px 40px;box-shadow:0 30px 70px -20px rgba(0,0,0,.5);position:relative}
+  .offer-card .ribbon{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--apricot);color:#fff;font-size:.78rem;font-weight:700;padding:8px 22px;border-radius:40px;letter-spacing:.05em;white-space:nowrap}
+  .offer-card h3{font-size:1.7rem;margin:14px 0 6px}
+  .offer-card .combo{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:24px 0;text-align:left}
+  .combo-pill{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;display:flex;gap:11px;align-items:center;font-weight:600;font-size:.92rem;flex:1;min-width:200px}
+  .combo-pill .e{font-size:1.5rem}
+  .combo-pill small{display:block;color:var(--muted);font-weight:400;font-size:.78rem}
+  .price-box{margin:26px 0}
+  .price-old{color:var(--muted);text-decoration:line-through;font-size:1.05rem}
+  .price-now{font-family:'Fraunces',serif;font-size:3rem;font-weight:700;color:var(--forest);line-height:1}
+  .price-now small{font-size:1.1rem;font-weight:500}
+  .price-pix{color:var(--apricot-deep);font-weight:700;font-size:.92rem;margin-top:6px}
+  .offer-trust{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-top:26px;font-size:.8rem;color:var(--muted)}
+  .offer-trust span{display:flex;align-items:center;gap:6px}
+
+  /* FOR YOU */
+  .foryou{background:var(--cream)}
+  .fy-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:900px;margin:0 auto}
+  .fy-col h3{font-size:1.3rem;margin-bottom:20px;display:flex;align-items:center;gap:10px}
+  .fy-col.yes h3{color:var(--forest)}
+  .fy-col.no h3{color:#a86a56}
+  .fy-col ul{list-style:none;display:grid;gap:14px}
+  .fy-col li{display:flex;gap:12px;align-items:flex-start;font-size:.98rem}
+  .fy-col li svg{flex-shrink:0;margin-top:3px}
+
+  /* REVIEWS LONG */
+  .reviews-long{background:var(--paper)}
+  .rl-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:920px;margin:0 auto}
+  .rl-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 10px 30px -18px rgba(15,46,35,.3)}
+  .rl-card .s{color:var(--apricot);letter-spacing:1px;margin-bottom:14px}
+  .rl-card p{font-size:1rem;margin-bottom:18px;color:var(--ink)}
+  .rl-card .rev-who small{color:var(--muted)}
+
+  /* FAQ */
+  .faq{background:var(--cream)}
+  .faq-list{max-width:760px;margin:0 auto;display:grid;gap:12px}
+  details{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  summary{padding:22px 26px;font-weight:700;font-size:1.02rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  summary::-webkit-details-marker{display:none}
+  summary .chev{transition:transform .25s;flex-shrink:0;color:var(--apricot)}
+  details[open] summary .chev{transform:rotate(180deg)}
+  details p{padding:0 26px 24px;color:var(--muted);font-size:.97rem}
+
+  /* FINAL CTA = duplicate */
+  .final{background:linear-gradient(160deg,var(--forest),var(--forest-deep));color:#fff;text-align:center}
+
+  /* FOOTER */
+  footer{background:var(--forest-deep);color:var(--sage);padding:56px 0 30px;font-size:.88rem}
+  .foot-grid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:34px}
+  .foot-logo{font-family:'Fraunces',serif;font-size:1.3rem;color:#fff;display:flex;align-items:center;gap:9px;margin-bottom:12px}
+  .foot-logo .dot{width:10px;height:10px;border-radius:50%;background:var(--apricot)}
+  footer p{max-width:340px;line-height:1.6}
+  .foot-links{display:flex;gap:40px;flex-wrap:wrap}
+  .foot-links div b{color:#fff;display:block;margin-bottom:12px;font-family:'DM Sans',sans-serif;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
+  .foot-links a{color:var(--sage);text-decoration:none;display:block;margin-bottom:9px;transition:color .2s}
+  .foot-links a:hover{color:var(--apricot)}
+  .foot-bottom{border-top:1px solid rgba(127,174,143,.18);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.78rem}
+  .disclaimer{font-size:.74rem;color:rgba(127,174,143,.6);margin-top:18px;line-height:1.5;max-width:700px}
+
+  /* MOBILE */
+  @media(max-width:920px){
+    .hero-grid{grid-template-columns:1fr;gap:48px}
+    .mockup{min-height:400px;margin-top:10px}
+    .rev-grid,.sol-grid,.steps{grid-template-columns:1fr}
+    .prob-grid,.fy-grid,.rl-grid{grid-template-columns:1fr}
+    .steps::before{display:none}
+    .bonus-item{grid-template-columns:auto 1fr;gap:14px}
+    .bonus-item .val{grid-column:2;text-align:left}
+    .nav .tag{display:none}
+    section{padding:68px 0}
+  }
+  @media(max-width:520px){
+    .hero{padding:54px 0 80px}
+    .price-now{font-size:2.5rem}
+    .offer-card{padding:40px 24px}
+    .ministats .row{gap:24px;font-size:.84rem}
+  }
+</style>
+
+<!-- Hotmart Launcher -->
+<script id="hotmart_launcher_script">(function(l,a,u,n,c,h,e,r){l['HotmartLauncherObject']=c;l[c]=l[c]||function(){(l[c].q=l[c].q||[]).push(arguments)},l[c].l=1*new Date();h=a.createElement(u),e=a.getElementsByTagName(u)[0];h.async=1;h.src=n;e.parentNode.insertBefore(h,e)})(window,document,'script','//launcher.hotmart.com/launcher.js','hot');hot('account','d1e81a36-2e35-340b-9d5c-6770594ab23b');</script>
+
+<!-- Hotmart UTM Tracking -->
+<script>
+function getHotmartLinkWithTracking(hotmartUrl) {
+  if (typeof window === 'undefined') return hotmartUrl;
+  let url;
+  try { url = new URL(hotmartUrl); } catch { return hotmartUrl; }
+
+  const allowed = new Set(['utm_source','utm_medium','utm_campaign','utm_term','utm_content','utm_id','gclid','fbclid','wbraid','gbraid','msclkid','src','sck']);
+  const incoming = new URLSearchParams(window.location.search);
+
+  incoming.forEach((value, key) => {
+    if (allowed.has(key) || key.startsWith('utm_')) {
+      if (!url.searchParams.has(key)) url.searchParams.set(key, value);
+    }
+  });
+
+  if (!url.searchParams.has('sck')) {
+    const parts = [];
+    ['sck','src','utm_source','utm_campaign','utm_medium','utm_content','utm_term'].forEach(k => {
+      if (incoming.has(k)) parts.push(incoming.get(k));
+    });
+    const source = parts.join('|');
+    if (source) url.searchParams.set('sck', source);
+  }
+
+  if (!url.searchParams.has('src')) {
+    const sck = url.searchParams.get('sck');
+    if (sck) url.searchParams.set('src', sck);
+  }
+
+  return url.toString();
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('a[href*="hotmart.com"]').forEach(function(el) {
+    el.href = getHotmartLinkWithTracking(el.href);
+  });
+});
+</script>
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1548450372903642');
+fbq('track','PageView');
+</script>
+<!-- End Meta Pixel -->
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1548450372903642&ev=PageView&noscript=1"/></noscript>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="wrap">
+    <nav class="nav">
+      <span class="tag">Protocolo Alimentar · 30 Dias</span>
+    </nav>
+
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Para mães de crianças com TDAH</span>
+        <h1>Menos crises, mais foco. A alimentação que <em>acalma</em> a mente do seu filho.</h1>
+        <p class="lede">Um protocolo alimentar de 30 dias, simples e prático, que ajuda a reduzir a agitação, melhorar o sono e a concentração — sem dietas impossíveis nem brigas na hora da refeição.</p>
+
+        <!-- MOCKUP: EBOOK + APP -->
+        <div class="mockup" aria-label="Mockup do ebook e aplicativo Mente Calma">
+          <div class="float-tag t1"><span class="em">🥗</span> Cardápio 30 dias</div>
+          <div class="ebook">
+            <svg class="leaf" viewBox="0 0 100 100" fill="none"><path d="M90 10C50 15 20 45 12 88c40-6 70-36 78-78z" fill="#7fae8f"/></svg>
+            <div class="ebook-inner">
+              <span class="badge">Método Mente Calma</span>
+              <div style="margin-top:auto">
+                <div class="et">Protocolo Alimentar 30 Dias</div>
+                <div class="es">Para crianças com TDAH</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="phone">
+            <div class="notch"></div>
+            <div class="screen">
+              <div class="pday">Dia 12 · Terça</div>
+              <div class="ph1">Rotina de hoje</div>
+              <div class="pcard"><span class="pcheck"></span><b>Café reforçado</b><span>proteína + fruta</span></div>
+              <div class="pcard"><b>Lancheira</b><span>pronta às 7h</span><div class="pbar"><i></i></div></div>
+              <div class="pcard"><b>Humor da tarde</b><span>😊 calmo</span></div>
+            </div>
+          </div>
+          <div class="float-tag t2"><span class="em">📱</span> App incluso</div>
+        </div>
+
+        <ul class="hero-bullets">
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#f3a05a"/><path d="M7 12.5l3 3 7-7" stroke="#0f2e23" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Cardápio completo dia a dia, café da manhã ao jantar
+          </li>
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#f3a05a"/><path d="M7 12.5l3 3 7-7" stroke="#0f2e23" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Lancheira escolar que a criança realmente come
+          </li>
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#f3a05a"/><path d="M7 12.5l3 3 7-7" stroke="#0f2e23" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            App para acompanhar humor, rotina e refeições
+          </li>
+        </ul>
+
+        <div class="hero-cta-row">
+          <a href="#oferta" class="btn">Quero Meu Filho Mais Calmo</a>
+          <span class="guarantee">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 2l8 3v6c0 5-3.4 9-8 11-4.6-2-8-6-8-11V5l8-3z" stroke="#7fae8f" stroke-width="1.7" stroke-linejoin="round"/></svg>
+            7 dias de garantia
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<!-- ============ AVALIAÇÕES CURTAS (após hero) ============ -->
+<section class="reviews-short">
+  <div class="wrap">
+    <div class="stars-line">
+      <span class="stars">★★★★★</span>
+      <span>Mais de 2.400 mães já aplicaram o método</span>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-card">
+        <div class="s">★★★★★</div>
+        <p>"Em duas semanas o sono dele melhorou demais. As manhãs ficaram bem menos caóticas."</p>
+        <div class="rev-who"><span class="av">AL</span><div><b>Aline R.</b><small>mãe do Théo, 7 anos</small></div></div>
+      </div>
+      <div class="rev-card">
+        <div class="s">★★★★★</div>
+        <p>"A lancheira foi a virada. Ela finalmente come o que mando e volta da escola mais tranquila."</p>
+        <div class="rev-who"><span class="av">CM</span><div><b>Camila S.</b><small>mãe da Lara, 6 anos</small></div></div>
+      </div>
+      <div class="rev-card">
+        <div class="s">★★★★★</div>
+        <p>"O app me salva. Marco o humor e já vejo o padrão dos dias mais agitados. Recomendo!"</p>
+        <div class="rev-who"><span class="av">PF</span><div><b>Patrícia F.</b><small>mãe do Davi, 8 anos</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROBLEMA ============ -->
+<section class="problem">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">O dia a dia que você conhece</span>
+      <h2>A agitação não começa na escola. Muitas vezes, começa no prato.</h2>
+      <p>Açúcar em excesso, corantes, ultraprocessados e refeições puladas afetam diretamente o comportamento, o sono e o foco de crianças com TDAH.</p>
+    </div>
+
+    <div class="prob-grid">
+      <div class="prob">
+        <h4><span class="x">✕</span> Crises e explosões depois do lanche</h4>
+        <p>O pico de açúcar acalma por minutos e depois vem a queda — junto com a irritabilidade.</p>
+      </div>
+      <div class="prob">
+        <h4><span class="x">✕</span> Noites mal dormidas para todos</h4>
+        <p>Sem os nutrientes certos no jantar, o corpo da criança não "desliga" na hora de dormir.</p>
+      </div>
+      <div class="prob">
+        <h4><span class="x">✕</span> Guerra na hora da refeição</h4>
+        <p>Você tenta o saudável, ela recusa, e tudo termina no que é prático — não no que faz bem.</p>
+      </div>
+      <div class="prob">
+        <h4><span class="x">✕</span> Mil informações soltas na internet</h4>
+        <p>Cada site diz uma coisa. Falta um plano claro, testado e feito para o seu dia corrido.</p>
+      </div>
+    </div>
+
+    <p class="prob-note">E se você tivesse um caminho pronto, sem precisar adivinhar mais nada?</p>
+  </div>
+</section>
+
+<!-- ============ SOLUÇÃO ============ -->
+<section class="solution">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow" style="color:var(--apricot)">A virada</span>
+      <h2>O Método Mente Calma organiza tudo por você</h2>
+      <p>Um protocolo alimentar pensado por dentro da rotina real de uma mãe — direto, prático e sustentável.</p>
+    </div>
+
+    <div class="sol-grid">
+      <div class="sol">
+        <div class="ic">📅</div>
+        <h3>Cardápio guiado de 30 dias</h3>
+        <p>Café, almoço, lanche e jantar definidos dia a dia. É só seguir, sem pensar no que fazer.</p>
+      </div>
+      <div class="sol">
+        <div class="ic">🍱</div>
+        <h3>Lancheira que funciona</h3>
+        <p>Combinações que estabilizam a energia e que a criança aceita comer de verdade.</p>
+      </div>
+      <div class="sol">
+        <div class="ic">📱</div>
+        <h3>App de acompanhamento</h3>
+        <p>Registre humor, sono e refeições e enxergue o progresso real do seu filho, semana a semana.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BÔNUS ============ -->
+<section class="bonus">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Tudo que vem junto</span>
+      <h2>Além do método, você leva esses bônus</h2>
+      <p>Materiais extras para tornar a mudança ainda mais fácil de manter no dia a dia.</p>
+    </div>
+
+    <div class="bonus-list">
+      <div class="bonus-item">
+        <div class="num">1</div>
+        <div><h4>Receitas rápidas anti-agitação</h4><p>20 receitas práticas de até 15 minutos, sem ingredientes difíceis.</p></div>
+      </div>
+      <div class="bonus-item">
+        <div class="bonus-tag">EXCLUSIVO</div>
+        <div class="num">2</div>
+        <div><h4>Lista de compras inteligente</h4><p>Tudo do mês organizado por seção do mercado. É só imprimir e ir.</p></div>
+      </div>
+      <div class="bonus-item">
+        <div class="num">3</div>
+        <div><h4>Guia de substituições</h4><p>Trocas saudáveis para os alimentos que mais atrapalham o foco e o sono.</p></div>
+      </div>
+      <div class="bonus-item">
+        <div class="num">4</div>
+        <div><h4>Rotina calmante noturna</h4><p>Passo a passo para noites tranquilas e um sono que realmente descansa.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMO FUNCIONA ============ -->
+<section class="how">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Simples assim</span>
+      <h2>Como funciona em 3 passos</h2>
+      <p>Do acesso ao primeiro dia mais calmo, sem complicação.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="circle">1</div>
+        <h3>Receba na hora</h3>
+        <p>Acesso imediato ao ebook e ao app logo após a compra, direto no seu celular.</p>
+      </div>
+      <div class="step">
+        <div class="circle">2</div>
+        <h3>Siga o cardápio</h3>
+        <p>Comece pelo dia 1. Tudo já está pronto: refeições, lancheira e lista de compras.</p>
+      </div>
+      <div class="step">
+        <div class="circle">3</div>
+        <h3>Acompanhe a mudança</h3>
+        <p>Registre o humor e o sono no app e veja seu filho mais focado e tranquilo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA OFERTA PRINCIPAL ============ -->
+<section class="offer" id="oferta">
+  <div class="wrap">
+    <div class="offer-card">
+      <span class="ribbon">★ Oferta de lançamento · Ebook + App juntos</span>
+      <h3>Método Mente Calma Completo</h3>
+      <p style="color:var(--muted)">Tudo que seu filho precisa para comer melhor e viver mais calmo.</p>
+
+      <div class="combo">
+        <div class="combo-pill"><span class="e">📖</span><div>Ebook — Protocolo 30 dias<small>cardápio + receitas + bônus</small></div></div>
+        <div class="combo-pill"><span class="e">📱</span><div>App de acompanhamento<small>humor, sono e rotina</small></div></div>
+      </div>
+
+      <div class="price-box">
+        <div class="price-old">De R$47 por</div>
+        <div class="price-now">R$<span>27</span><small>,00</small></div>
+        <div class="price-pix">ou 12x de R$2,70 · à vista no Pix</div>
+      </div>
+
+      <a href="https://pay.hotmart.com/R104707710H" class="btn btn-big" style="width:100%">Quero Meu Filho Mais Calmo<span class="sub">Acesso imediato ao ebook + app</span></a>
+
+      <div class="offer-trust">
+        <span>🔒 Compra 100% segura</span>
+        <span>⚡ Entrega imediata</span>
+        <span>🛡️ 7 dias de garantia</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ESTE GUIA É PRA VOCÊ ============ -->
+<section class="foryou">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Antes de decidir</span>
+      <h2>Este guia é pra você?</h2>
+      <p>Veja se faz sentido para o seu momento.</p>
+    </div>
+
+    <div class="fy-grid">
+      <div class="fy-col yes">
+        <h3>✓ É pra você se…</h3>
+        <ul>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#1d4a39"/><path d="M7 12.5l3 3 7-7" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Seu filho tem TDAH e você sente que a alimentação influencia o comportamento.</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#1d4a39"/><path d="M7 12.5l3 3 7-7" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Você quer um plano pronto, sem perder horas pesquisando.</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#1d4a39"/><path d="M7 12.5l3 3 7-7" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Você quer mudanças realistas, que cabem na rotina corrida.</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#1d4a39"/><path d="M7 12.5l3 3 7-7" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Você quer acompanhar o progresso e enxergar resultado.</li>
+        </ul>
+      </div>
+      <div class="fy-col no">
+        <h3>✕ Não é pra você se…</h3>
+        <ul>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#e3d9d2"/><path d="M8 8l8 8M16 8l-8 8" stroke="#a86a56" stroke-width="2.2" stroke-linecap="round"/></svg>Você busca uma solução mágica que age sem nenhum esforço.</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#e3d9d2"/><path d="M8 8l8 8M16 8l-8 8" stroke="#a86a56" stroke-width="2.2" stroke-linecap="round"/></svg>Você quer substituir o acompanhamento médico ou nutricional.</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#e3d9d2"/><path d="M8 8l8 8M16 8l-8 8" stroke="#a86a56" stroke-width="2.2" stroke-linecap="round"/></svg>Você não pretende aplicar nenhuma mudança na alimentação.</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#e3d9d2"/><path d="M8 8l8 8M16 8l-8 8" stroke="#a86a56" stroke-width="2.2" stroke-linecap="round"/></svg>Você prefere continuar tentando no improviso, sem um plano.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AVALIAÇÕES LONGAS ============ -->
+<section class="reviews-long">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Histórias reais</span>
+      <h2>O que as mães contam depois de 30 dias</h2>
+    </div>
+
+    <div class="rl-grid">
+      <div class="rl-card">
+        <div class="s">★★★★★</div>
+        <p>"Eu estava exausta de tentar de tudo. Com o cardápio pronto, parei de brigar na cozinha e o Théo melhorou o sono na primeira semana. As manhãs aqui em casa eram um caos — hoje conseguimos sair de casa sem crise."</p>
+        <div class="rev-who"><span class="av">AL</span><div><b>Aline R.</b><small>São Paulo · mãe do Théo, 7</small></div></div>
+      </div>
+      <div class="rl-card">
+        <div class="s">★★★★★</div>
+        <p>"O diferencial pra mim foi o app. Comecei a marcar o humor da Lara todo dia e percebi que nos dias com mais açúcar ela ficava muito mais agitada. Ver isso preto no branco mudou a forma como eu cuido dela."</p>
+        <div class="rev-who"><span class="av">CM</span><div><b>Camila S.</b><small>Curitiba · mãe da Lara, 6</small></div></div>
+      </div>
+      <div class="rl-card">
+        <div class="s">★★★★★</div>
+        <p>"A lista de compras me economizou tempo e dinheiro. Vou ao mercado uma vez e já sei tudo do mês. E o melhor: o Davi voltou a comer fruta sem reclamar. Valeu cada centavo."</p>
+        <div class="rev-who"><span class="av">PF</span><div><b>Patrícia F.</b><small>Salvador · mãe do Davi, 8</small></div></div>
+      </div>
+      <div class="rl-card">
+        <div class="s">★★★★★</div>
+        <p>"Achei que seria mais uma dieta impossível. Não é. É realista, dá pra fazer trabalhando fora. A rotina noturna então salvou minhas noites — ele dorme em metade do tempo de antes."</p>
+        <div class="rev-who"><span class="av">JM</span><div><b>Juliana M.</b><small>Belo Horizonte · mãe do Enzo, 9</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2>Perguntas que toda mãe faz</h2>
+    </div>
+
+    <div class="faq-list">
+      <details open>
+        <summary>Como recebo o acesso?<span class="chev">▾</span></summary>
+        <p>Logo após a confirmação do pagamento, você recebe por e-mail o ebook e o link de acesso ao app. Tudo digital, com entrega imediata — pode começar hoje mesmo.</p>
+      </details>
+      <details>
+        <summary>Isso substitui o acompanhamento médico?<span class="chev">▾</span></summary>
+        <p>Não. O Método Mente Calma é um material educativo e de apoio à rotina alimentar. Ele complementa, mas não substitui, a orientação do médico, pediatra ou nutricionista do seu filho.</p>
+      </details>
+      <details>
+        <summary>Meu filho é muito seletivo. Vai funcionar?<span class="chev">▾</span></summary>
+        <p>O método foi pensado para crianças seletivas. As combinações são pensadas para a aceitação real, e o guia de substituições ajuda a adaptar pratos sem perder o valor nutricional.</p>
+      </details>
+      <details>
+        <summary>Funciona em qualquer celular?<span class="chev">▾</span></summary>
+        <p>Sim. O ebook abre em qualquer aparelho (celular, tablet ou computador) e o app funciona direto pelo navegador, sem precisar instalar nada.</p>
+      </details>
+      <details>
+        <summary>E se eu não gostar?<span class="chev">▾</span></summary>
+        <p>Você tem 7 dias de garantia. Se sentir que não é para você, é só pedir o reembolso dentro desse prazo e devolvemos 100% do valor, sem perguntas.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL (duplicado) ============ -->
+<section class="final">
+  <div class="wrap">
+    <div class="offer-card">
+      <span class="ribbon">★ Oferta de lançamento · Ebook + App juntos</span>
+      <h3>Método Mente Calma Completo</h3>
+      <p style="color:var(--muted)">Tudo que seu filho precisa para comer melhor e viver mais calmo.</p>
+
+      <div class="combo">
+        <div class="combo-pill"><span class="e">📖</span><div>Ebook — Protocolo 30 dias<small>cardápio + receitas + bônus</small></div></div>
+        <div class="combo-pill"><span class="e">📱</span><div>App de acompanhamento<small>humor, sono e rotina</small></div></div>
+      </div>
+
+      <div class="price-box">
+        <div class="price-old">De R$197 por</div>
+        <div class="price-now">R$<span>27</span><small>,00</small></div>
+        <div class="price-pix">ou 12x de R$2,70 · à vista no Pix</div>
+      </div>
+
+      <a href="https://pay.hotmart.com/R104707710H" class="btn btn-big" style="width:100%">Quero Meu Filho Mais Calmo<span class="sub">Acesso imediato ao ebook + app</span></a>
+
+      <div class="offer-trust">
+        <span>🔒 Compra 100% segura</span>
+        <span>⚡ Entrega imediata</span>
+        <span>🛡️ 7 dias de garantia</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot"></span>Mente Calma</div>
+        <p>Um protocolo alimentar para ajudar crianças com TDAH a viverem com mais foco, sono e tranquilidade — apoiando mães na rotina real.</p>
+      </div>
+      <div class="foot-links">
+        <div>
+          <b>Produto</b>
+          <a href="#oferta">Comprar agora</a>
+          <a href="#">O método</a>
+          <a href="#">Bônus inclusos</a>
+        </div>
+        <div>
+          <b>Ajuda</b>
+          <a href="#">Perguntas frequentes</a>
+          <a href="#">Suporte</a>
+          <a href="#">Garantia</a>
+        </div>
+        <div>
+          <b>Legal</b>
+          <a href="#">Termos de uso</a>
+          <a href="#">Privacidade</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2026 Método Mente Calma. Todos os direitos reservados.</span>
+      <span>Feito com cuidado para mães reais.</span>
+    </div>
+
+    <p class="disclaimer">Aviso: este material tem caráter educativo e de apoio à rotina alimentar familiar. Não substitui consulta, diagnóstico ou tratamento médico, pediátrico ou nutricional. Resultados podem variar de criança para criança. Em caso de dúvidas sobre a alimentação ou a saúde do seu filho, consulte um profissional de saúde.</p>
+  </div>
+</footer>
+
+</body>
+</html>

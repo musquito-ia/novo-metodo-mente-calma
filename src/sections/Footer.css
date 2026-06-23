@@ -1,0 +1,7 @@
+#footer-cta { padding: 100px 0; background: linear-gradient(160deg,#0f3d27,#2d6a4f); text-align: center; }
+#footer-cta h2 { font-size: clamp(2rem,5vw,3rem); color: #fff; line-height: 1.2; max-width: 680px; margin: 0 auto 20px; }
+#footer-cta p { color: rgba(255,255,255,0.75); font-size: 18px; max-width: 500px; margin: 0 auto 40px; line-height: 1.65; }
+.leaf-bg { position: absolute; font-size: 200px; opacity: .04; user-select: none; pointer-events: none; }
+
+footer { background: #0a2b1a; padding: 32px 0; text-align: center; }
+footer p { color: rgba(255,255,255,0.4); font-size: 13px; }

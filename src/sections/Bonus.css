@@ -1,0 +1,19 @@
+#bonus { padding: 100px 0; background: var(--creme); }
+#bonus .section-header { text-align: center; margin-bottom: 64px; }
+#bonus .section-header h2 { font-size: clamp(2rem,4vw,2.8rem); color: var(--verde); line-height: 1.2; max-width: 700px; margin: 0 auto 16px; }
+.bonus-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.bonus-card {
+  display: flex;
+  gap: 20px;
+  background: var(--branco);
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  border: 1px solid var(--verde-pale);
+  transition: transform .2s, box-shadow .2s;
+}
+.bonus-card:hover { transform: translateY(-4px); box-shadow: 0 12px 36px rgba(45,106,79,0.12); }
+.bonus-badge { background: linear-gradient(135deg, var(--verde), var(--verde-med)); color: #fff; border-radius: 14px; width: 56px; height: 56px; display: flex; align-items: center; justify-content: center; font-size: 26px; flex-shrink: 0; }
+.bonus-info h4 { color: var(--verde); font-size: 1rem; margin-bottom: 6px; }
+.bonus-info p { color: var(--texto2); font-size: 13px; line-height: 1.6; }
+.bonus-tag { display: inline-block; background: var(--verde-pale); color: var(--verde); font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: 3px 10px; border-radius: 50px; margin-bottom: 6px; }
